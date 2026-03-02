@@ -1,0 +1,40 @@
+
+
+/* Color palette circles with white border outline */
+.palette-circle {
+  border: 2px solid #fff;
+  box-shadow: 0 0 2px rgba(255, 255, 255, 0.5);
+  transition: all 0.2s ease-in-out;
+}
+
+.palette-circle:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.9);
+}
+
+/* Underline effect for nav links */
+.nav-link-underline {
+  position: relative;
+  padding-bottom: 4px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav-link-underline::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background-color: currentColor;
+  transition: width 0.3s ease-in-out;
+}
+
+.nav-link-underline:hover::after {
+  width: 100%;
+}
+
+.nav-link-underline.active::after {
+  width: 100%;
+}
